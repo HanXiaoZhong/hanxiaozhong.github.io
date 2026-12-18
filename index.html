@@ -1,325 +1,396 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Hanxiao Zhong</title>
-<link rel="icon" type="image/x-icon" href="favicon.ico">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<meta name="google-site-verification" content="gtNBoqNWksbcj6YoYbesw1CzDPs6bdsT47SA5KhiAJE" />
-<style>
-  
-:root {
-  --header-height: 90px;
-  --navbar-height: 46px;
-}
-  
-body{
-  font-size: 16px;
-  font-family: "Montserrat", sans-serif;
-  text-align:justify;
-  line-height:25px;
-  overflow-y: scroll;
-  scroll-behavior: smooth;
-  scroll-snap-type: y mandatory;
-}
+  <title>Hanxiao Zhong</title>
 
-h1 {
-  font-size: 40px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 300;
-  color: #c8ad7f;
-}
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-h2 {
-  font-size: 30px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 300;
-  margin-top: 1em;
-}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 
-h4 {
-  font-size: 20px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
-  margin-bottom: 0.83em;
-}
+  <meta name="google-site-verification" content="gtNBoqNWksbcj6YoYbesw1CzDPs6bdsT47SA5KhiAJE">
 
-h5 {
-  font-size: 18px;
-  font-family: "Montserrat", sans-serif;
-  font-weight: 400;
-  margin-top: 0.30em;
-  margin-bottom: 0.83em;
-}
-
-.header {
-  font-family: "Montserrat", sans-serif;
-  font-weight: 200;
-  background-color: white;
-  text-align: center;
-  font-size: 60px;
-  line-height: 72px; 
-  padding: 0em;
-  height: var(--header-height);
-  scroll-snap-align: start;
-}
-
-.header p { margin: 30px; }
-
-  
-#navbar {
-  overflow: hidden;
-  background-color: white;
-  display: flex; /* Make the navbar a flex container */
-  justify-content: center; /* Center the navbar items horizontally */
-  width: 100%; /* Make the navbar full-width */
-  height: var(--navbar-height);
-  box-sizing: border-box;
-}
-
-#navbar a {
-  float: left;
-  display: flex;
-  color: #c8ad7f;
-  text-align: center;
-  padding: 10px 16px 10px;
-  text-decoration: none;
-  font-size: 26px;
-  height: 26px;
-  
-}
-
-#navbar a:hover {
-  background-color: white;
-  color: #0404aa;
-}
-
-#navbar a.active {
-  background-color: white;
-  color: #0404aa;
-}
-
-#home {
-  height: calc(100vh - var(--header-height) - var(--navbar-height));
-  box-sizing: border-box;
-  padding: 2em;
-  max-width: 70%;
-  margin: auto;
-  display: flex;
-  align-items: top;
-  overflow: hidden;
-  scroll-snap-align: start;
-}
-
-body.navbar-sticky #home {
-  padding-top: calc(var(--navbar-height) + 2em);
-}
-
-.content {
-  padding: 2em;
-  max-width: 70%;
-  margin: auto;
-  display: block;
-}
-
-.sticky{
-  position: fixed;
-  top: 0;
-  width: 100%;
-  z-index: 100;
-}
-
-.sticky + * {
-  padding-top: var(--navbar-height);
-}
-
-.split-section {
-  display: flex; /* Use flexbox to create a flex container */
-  flex-wrap: wrap; /* Allow flex items to wrap to the next line */
-  width: 100%;
-}
-
-.left-column, .right-column {
-  flex: 1; /* Each column takes up half of the container */
-  justify-content: center; /* Center the navbar items horizontally */
-}
-
-.left-column {
-  padding-right: 30px; /* Add padding between columns */ 
-}
-
-.right-column {
-  padding-left: 30px; /* Add padding between columns */
-}
-  
-.hidden-paragraph {
-  font-size: 16px; /* Adjust the font size as needed */
-  color: #333; /* Optional: change the color of the paragraph text */
- }
-
-
-.toggle-link {
-  font-size: 16px;
-  cursor: pointer;
-  color: #000000;
-}
-.toggle-link:hover {
-  font-size: 16px;
-  cursor: pointer;
-  color: #000000;
-}
-  
-img{
-  max-width: 100%; /* Ensure the image doesn't exceed the container width */
-}
-
-.responsive-image {
-        display: block;
-        width: 100%;
-        height: auto; /* Maintain aspect ratio */
-        max-width: 500px; /* Optional: maximum width */
-        margin-left: auto;
-        margin-right: auto;
+  <style>
+    :root {
+      --header-height: 90px;
+      --navbar-height: 46px;
     }
-  
-#research {
-  scroll-margin-top: var(--navbar-height);
-  min-height: calc(100vh - var(--navbar-height));
-  align-content: center;
-  scroll-snap-align: start;
-}
-  
-@media (max-width: 768px) {
-  :root { --header-height: 60px;}
 
-  .header {
-    font-size: 36px;
-    line-height: var(--header-height);
-  }
+    body {
+      font-size: 16px;
+      font-family: "Montserrat", sans-serif;
+      text-align: justify;
+      line-height: 25px;
+      overflow-y: scroll;
+      scroll-behavior: smooth;
+      scroll-snap-type: y mandatory;
+    }
 
-  .header p {
-    margin: 0;
-  }
+    h1 {
+      font-size: 40px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 300;
+      color: #c8ad7f;
+    }
 
-  .left-column, .right-column {
-    flex-basis: 100%;
-    padding: 0;
-  }
+    h2 {
+      font-size: 30px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 300;
+      margin-top: 1em;
+    }
 
-  #home {
-    height: auto;
-    min-height: calc(100vh - var(--header-height) - var(--navbar-height));
-    padding: 1em;
-    max-width: 95%;
-    align-items: flex-start;
-  }
+    h4 {
+      font-size: 20px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      margin-bottom: 0.83em;
+    }
 
-  #research {
-    padding: 1em;
-    max-width: 95%;
-  }
+    h5 {
+      font-size: 18px;
+      font-family: "Montserrat", sans-serif;
+      font-weight: 400;
+      margin-top: 0.30em;
+      margin-bottom: 0.83em;
+    }
 
-  /* When navbar is sticky on mobile, push home content down */
-  .sticky + #home {
-    padding-top: calc(var(--navbar-height) + 1em);
-    height: auto;
-  }
-}  
-</style>
+    .header {
+      font-family: "Montserrat", sans-serif;
+      font-weight: 200;
+      background-color: white;
+      text-align: center;
+      font-size: 60px;
+      line-height: 72px;
+      padding: 0em;
+      height: var(--header-height);
+      scroll-snap-align: start;
+    }
+
+    .header p {
+      margin: 30px;
+    }
+
+    #navbar {
+      overflow: hidden;
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      width: 100%;
+      height: var(--navbar-height);
+      box-sizing: border-box;
+    }
+
+    #navbar a {
+      float: left;
+      display: flex;
+      color: #c8ad7f;
+      text-align: center;
+      padding: 10px 16px 10px;
+      text-decoration: none;
+      font-size: 26px;
+      height: 26px;
+    }
+
+    #navbar a:hover {
+      background-color: white;
+      color: #0404aa;
+    }
+
+    #navbar a.active {
+      background-color: white;
+      color: #0404aa;
+    }
+
+    #home {
+      height: calc(100vh - var(--header-height) - var(--navbar-height));
+      box-sizing: border-box;
+      padding: 2em;
+      max-width: 70%;
+      margin: auto;
+      display: flex;
+      align-items: top;
+      overflow: hidden;
+      scroll-snap-align: start;
+    }
+
+    body.navbar-sticky #home {
+      padding-top: calc(var(--navbar-height) + 2em);
+    }
+
+    .content {
+      padding: 2em;
+      max-width: 70%;
+      margin: auto;
+      display: block;
+    }
+
+    .sticky {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 100;
+    }
+
+    .sticky + * {
+      padding-top: var(--navbar-height);
+    }
+
+    .split-section {
+      display: flex;
+      flex-wrap: wrap;
+      width: 100%;
+    }
+
+    .left-column,
+    .right-column {
+      flex: 1;
+      justify-content: center;
+    }
+
+    .left-column {
+      padding-right: 30px;
+    }
+
+    .right-column {
+      padding-left: 30px;
+    }
+
+    .hidden-paragraph {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .toggle-link {
+      font-size: 16px;
+      cursor: pointer;
+      color: #000000;
+    }
+
+    .toggle-link:hover {
+      font-size: 16px;
+      cursor: pointer;
+      color: #000000;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    .responsive-image {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    #research {
+      scroll-margin-top: var(--navbar-height);
+      min-height: calc(100vh - var(--navbar-height));
+      align-content: center;
+      scroll-snap-align: start;
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --header-height: 60px;
+      }
+
+      .header {
+        font-size: 36px;
+        line-height: var(--header-height);
+      }
+
+      .header p {
+        margin: 0;
+      }
+
+      .left-column,
+      .right-column {
+        flex-basis: 100%;
+        padding: 0;
+      }
+
+      #home {
+        height: auto;
+        min-height: calc(100vh - var(--header-height) - var(--navbar-height));
+        padding: 1em;
+        max-width: 95%;
+        align-items: flex-start;
+      }
+
+      #research {
+        padding: 1em;
+        max-width: 95%;
+      }
+
+      .sticky + #home {
+        padding-top: calc(var(--navbar-height) + 1em);
+        height: auto;
+      }
+    }
+  </style>
 </head>
-   
+
 <body>
-<div class="header">
-  <p>Hanxiao Zhong</p>
-</div>
-  
-<div id="navbar">
-  <a href="#">Home</a>
-  <a href="#research">Research</a>
-  <a href="ZHONG_HANXIAO_CV.pdf" target="_blank">C.V.</a>
-</div>
-
-<div id="home">
-<section class="split-section">
-  <div class="left-column">
-    <!-- <img src="IMG_4996.jpeg" class="responsive-image" alt=" ">-->
-    <img src="_MDL4990.jpg" class="responsive-image" alt=" ">
+  <div class="header">
+    <p>Hanxiao Zhong</p>
   </div>
-  <div class="right-column">
-    <p>I am an Econ PhD student at KU Leuven.</p>
-    <p>My research interests lie in international economics, digitalization, trade, and development.</p>
-    <p>I expect to graduate from KU Leuven in 2027 (Fingers-crossed).</p>
-    <p>Here is my <a href="ZHONG_HANXIAO_CV.pdf" target="_blank" style="color: black; font-weight: 500;">CV</a>.</p>
-    <p>You can contact me at <a href="mailto:hanxiao.zhong@kuleuven.be" style="color: black; font-weight: 500;">hanxiao.zhong@kuleuven.be</a> or <a href="mailto:hanxiao.zhong@graduateinstitute.ch" style="color: black; font-weight: 500;">hanxiao.zhong@graduateinstitute.ch</a>.</p>
+
+  <div id="navbar">
+    <a href="#">Home</a>
+    <a href="#research">Research</a>
+    <a href="ZHONG_HANXIAO_CV.pdf" target="_blank">C.V.</a>
   </div>
-</section>
-</div>
 
-<div id="research" class="content">
-  <h1>Research</h1>
-  <h2>Working papers</h2>
-  <h4 style="margin-bottom: 0.5em;text-align: left;"><a href="papers/Bignon_JMP.pdf" target="_blank" style="color: black;">Pharmaceuticals and Digital Health: Evidence from Data-driven Insights on the Impact of Continuous Glucose Monitors</a></h4>
-  <p><a href="#" class="toggle-link" data-target="abstract-2" style="text-decoration: none;">Abstract</a></p>
-  <p id="abstract-2" class="hidden-paragraph" style="display: none;">
-    Digital health technologies, such as Continuous Glucose Monitors (CGMs), are transforming the availability of patient-level data, potentially influencing other healthcare markets. This paper examines how insights from digital health data influence pharmaceutical markets, focusing on the impact of CGMs on insulin choice.
-  </p>
-      
-  <h4><a href="papers/Bignon_Iaria_Lasio_2023.pdf" target="_blank" style="color: black;">Strategic tier design in Health insurance: The case of Medicare part D</a> [January 2023]</h4>
-  <h5>Joint with <a href="https://sites.google.com/view/alessandro-iaria-economics" target="_blank" style="color: black; font-weight: 550;">Alessandro Iaria</a> and <a href="http://www.lauralasio.com" target="_blank" style="color: black; font-weight: 550;">Laura Lasio</a></h5>
-  <p><a href="#" class="toggle-link" data-target="abstract-1" style="text-decoration: none;">Abstract</a></p>
-  <p id="abstract-1" class="hidden-paragraph" style="display: none;"> 
-    We study the role of tier design in Medicare Part D. In the period 2013-2017, plans expanded the number of tiers in their formularies from three/four to five and systematically shifted generics to higher tiers, increasing patient cost-sharing.
-  </p>
-  
-  <h2>Work in progress</h2>
-  <h5>Biologic drugs and learning-by-doing</h5>
-  <p>Joint with Pierre Dubois.</p>
-  <h5 style="margin-bottom: 1em;">The consequences of monitoring drug abuse: Physicians behavior towards secured prescription pads</h5>
-</div>
+  <div id="home">
+    <section class="split-section">
+      <div class="left-column">
+        <img src="_MDL4990.jpg" class="responsive-image" alt=" ">
+      </div>
 
-<script>
-window.onscroll = function() {myFunction()};
+      <div class="right-column">
+        <p>I am an Econ PhD student at KU Leuven.</p>
 
-var navbar = document.getElementById("navbar");
-var sticky = navbar.offsetTop;
+        <p>
+          My research interests lie in international economics,
+          digitalization, trade, and development.
+        </p>
 
-function myFunction() {
-  if (window.pageYOffset >= sticky) {
-    navbar.classList.add("sticky")
-  } else {
-    navbar.classList.remove("sticky");
-  }
-}
-</script>
+        <p>
+          I expect to graduate from KU Leuven in 2028 (Fingers-crossed).
+        </p>
 
-<script>
-  document.addEventListener('DOMContentLoaded', function() {
-    // Select all elements with the class 'toggle-link'
-    const toggleLinks = document.querySelectorAll('.toggle-link');
-    
-    // Iterate through each toggle link
-    toggleLinks.forEach(function(link) {
-      link.addEventListener('click', function(event) {
-        event.preventDefault(); // Prevent default link behavior
-        
-        // Get the target paragraph ID from the data-target attribute
-        const targetId = link.getAttribute('data-target');
-        const targetParagraph = document.getElementById(targetId);
-        
-        // Toggle the display of the target paragraph
-        if (targetParagraph.style.display === 'none') {
-          targetParagraph.style.display = 'block';
-          link.textContent = 'Hide Abstract';
-        } else {
-          targetParagraph.style.display = 'none';
-          link.textContent = 'Abstract';
-        }
+        <p>
+          Here is my
+          <a href="ZHONG_HANXIAO_CV.pdf" target="_blank"
+             style="color: black; font-weight: 500;">CV</a>.
+        </p>
+
+        <p>
+          You can contact me at
+          <a href="mailto:hanxiao.zhong@kuleuven.be"
+             style="color: black; font-weight: 500;">hanxiao.zhong@kuleuven.be</a>
+          or
+          <a href="mailto:hanxiao.zhong@graduateinstitute.ch"
+             style="color: black; font-weight: 500;">hanxiao.zhong@graduateinstitute.ch</a>.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <div id="research" class="content">
+    <h1>Research</h1>
+
+    <h4 style="margin-bottom: 0.5em; text-align: left;">
+      Firm-level Digital Presence and Performance
+    </h4>
+
+    <p>
+      <a href="#" class="toggle-link" data-target="abstract-1"
+         style="text-decoration: none;">Abstract</a>
+    </p>
+
+    <p id="abstract-1" class="hidden-paragraph" style="display: none;">
+      In recent years, a growing literature has examined the role of digital
+      infrastructure and technologies in shaping firm performance. Yet,
+      rigorous causal evidence on the impact of digital presence—defined as
+      firms’ online visibility through an official website—remains limited.
+      This paper addresses this gap by constructing a firm-level, time-varying
+      website indicator using web-scraping technology, enabling the creation
+      of a novel database tracking website adoption for the full population
+      of Belgian firms over the past 34 years. Applying a staggered
+      difference-in-differences framework, we find that digital presence
+      increases firm sales by 24.28% on average and also leads to a 13.03%
+      increase in firm employment, although the latter effect is more
+      short-lived. We further document pronounced digital resilience in sales,
+      with the impact on sales strengthening during and after the 2008
+      financial crisis. The baseline findings are robust to a range of
+      robustness checks, including an IV 2SLS specification addressing
+      endogeneity from unobserved firm-level confounders.
+    </p>
+
+    <h4 style="margin-bottom: 0.5em; text-align: left;">
+      Firm-level Digital Presence and Export Dynamics
+    </h4>
+
+    <p>
+      <a href="#" class="toggle-link" data-target="abstract-2"
+         style="text-decoration: none;">Abstract</a>
+    </p>
+
+    <p id="abstract-2" class="hidden-paragraph" style="display: none;">
+      Digitalization is widely viewed as reducing information frictions that
+      constrain international trade. Yet limited evidence exists on whether a
+      concrete and observable form of firm-level digitalization—adopting an
+      official website—changes firms’ export behavior. We construct firm-level
+      dates of official website adoption and link them to population-wide
+      administrative records and customs transactions from the National Bank
+      of Belgium. We examine three margins of export behavior: export
+      participation and, among firms with prior export experience, the number
+      of foreign destinations served and the intensive margin of exports. For
+      export participation, we estimate firm fixed-effects linear probability
+      models, complemented by conditional fixed-effects logit models. For the
+      destination and intensive margins, we apply a staggered
+      difference-in-differences framework that allows treatment effects to vary
+      across adoption cohorts and over time. Website adoption is associated
+      with a 0.6 percentage-point increase in the probability of exporting.
+      Among firms with prior export experience, the estimates provide suggestive
+      evidence of destination expansion: the overall average treatment effect
+      on treated firms is 0.37 additional foreign destinations, while the
+      strongest dynamic evidence appears six years after adoption, when the
+      estimate is statistically significant at the 5% level. The estimates also
+      indicate a short-lived increase in export value but no detectable change
+      in export intensity. Overall, the findings point to the extensive
+      margin—most clearly export participation and, more tentatively, broader
+      destination reach—as the principal dimension of export adjustment
+      associated with website adoption, with limited evidence of sustained
+      intensive-margin effects.
+    </p>
+  </div>
+
+  <script>
+    window.onscroll = function() {
+      myFunction();
+    };
+
+    var navbar = document.getElementById("navbar");
+    var sticky = navbar.offsetTop;
+
+    function myFunction() {
+      if (window.pageYOffset >= sticky) {
+        navbar.classList.add("sticky");
+      } else {
+        navbar.classList.remove("sticky");
+      }
+    }
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const toggleLinks = document.querySelectorAll(".toggle-link");
+
+      toggleLinks.forEach(function(link) {
+        link.addEventListener("click", function(event) {
+          event.preventDefault();
+
+          const targetId = link.getAttribute("data-target");
+          const targetParagraph = document.getElementById(targetId);
+
+          if (targetParagraph.style.display === "none") {
+            targetParagraph.style.display = "block";
+            link.textContent = "Hide Abstract";
+          } else {
+            targetParagraph.style.display = "none";
+            link.textContent = "Abstract";
+          }
+        });
       });
     });
-  });
-</script>
-    
+  </script>
 </body>
 </html>
